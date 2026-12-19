@@ -1,0 +1,6 @@
+# Compiled C executables (files without extensions)
+lab-programs/*
+!lab-programs/*.c
+!lab-programs/*.h
+*.exe
+*.out
